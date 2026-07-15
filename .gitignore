@@ -1,0 +1,6 @@
+.DS_Store
+*.zip
+*.psd
+*.ai
+node_modules/
+.vercel/
